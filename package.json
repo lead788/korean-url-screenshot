@@ -1,0 +1,53 @@
+{
+  "name": "korean-url-screenshot",
+  "version": "1.0.0",
+  "description": "웹 페이지의 화면 캡처와 HTML을 가져오는 Node.js 라이브러리 | Capture a screenshot or fetch the HTML of a web page.",
+  "keywords": [
+    "korean",
+    "korea",
+    "url-screenshot",
+    "website-screenshot",
+    "html-extract",
+    "화면캡처",
+    "웹페이지캡처",
+    "스크린샷",
+    "HTML추출",
+    "웹페이지",
+    "미리보기이미지",
+    "apick"
+  ],
+  "license": "MIT",
+  "author": "APICK (https://apick.app)",
+  "homepage": "https://apick.app/dev_guide/url_screenshot?utm_source=npm&utm_medium=lib&utm_campaign=korean-url-screenshot",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lead788/korean-url-screenshot.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lead788/korean-url-screenshot/issues"
+  },
+  "main": "./src/index.cjs",
+  "module": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs",
+      "require": "./src/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "sideEffects": false
+}
