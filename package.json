@@ -1,6 +1,6 @@
 {
   "name": "korean-url-screenshot",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "웹 페이지의 화면 캡처와 HTML을 가져오는 Node.js 라이브러리 | Capture a screenshot or fetch the HTML of a web page.",
   "keywords": [
     "korean",
